@@ -1,0 +1,8 @@
+{
+  "hosting": {
+    "site": "wakeelnet",
+    "public": ".",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**", "README.md"],
+    "headers": [{"source": "/index.html", "headers": [{"key": "Cache-Control", "value": "no-cache"}]}]
+  }
+}
