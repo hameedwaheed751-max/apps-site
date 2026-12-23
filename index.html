@@ -324,6 +324,7 @@ footer a{color:#cfe5db}
     </div>
     <div class="dlc sub">
       <h3>مشترك نت <small>للمشترك، مجاني</small></h3>
+      <p style="color:#cdc6ec;font-size:15px">لتثبيت ملف APK اسمح لمتصفحك بتثبيت التطبيقات من مصادر غير معروفة عندما يطلب الهاتف ذلك.</p>
       <div class="dl" id="dlSub"></div>
     </div>
   </div>
@@ -425,14 +426,16 @@ fetch(PRICES_URL, {cache:'no-store'})
 const DL = {
   net: [
     ['download','Google Play','أندرويد','https://play.google.com/store/apps/details?id=com.netagent.app'],
-    ['pc','ويندوز','تحميل مباشر','https://github.com/hameedwaheed751-max/apps-site/releases/latest/download/NetAgent-Setup.exe'],
+    ['pc','ويندوز','تحميل مباشر','https://github.com/hameedwaheed751-max/apps-site/releases/download/downloads/NetAgent-Setup.exe'],
     ['web','الويب','افتح في المتصفح','https://hameedwaheed751-max.github.io/ha/'],
   ],
   sub: [
     ['download','Google Play','أندرويد','https://play.google.com/store/apps/details?id=com.mushtaraknet.app'],
+    ['apk','ملف APK','تحميل مباشر، 61 ميغا','https://github.com/hameedwaheed751-max/apps-site/releases/download/downloads/MushtarakNet.apk'],
     ['web','الويب','افتح في المتصفح','https://mushtarak-net.onrender.com/'],
   ],
 };
+ic.apk = '<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M12 7v7m0 0-3-3m3 3 3-3M10 18h4"/>';
 ic.pc = '<rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>';
 ic.web = '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>';
 const dl = a => a.map(([k,t,s,u]) => `<a class="btn dlb" href="${u}" rel="noopener">${svg(k)}<span><small>${s}</small>${t}</span></a>`).join('');
