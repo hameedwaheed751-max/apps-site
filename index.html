@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موقع وكيل نت ومشترك نت</title>
+<meta name="claude:search" content="تصميم مقترح لموقع تعريفي بتطبيقين لخدمة الإنترنت: وكيل نت لإدارة المشتركين ومشترك نت للمشترك. يشرح كيف يرتبط التطبيقان، ومزايا كل منهما، والباقات والأسعار، وخطوات الاشتراك والأسئلة الشائعة. صفحة عربية من اليمين لليسار بألوان أخضر داكن وبنفسجي، تشبه صفحة هبوط لتطبيق.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1611);--soft:light-dark(#eef3f0,#12221b);--ink:light-dark(#142520,#e6f0eb);--mute:light-dark(#4e6159,#9db3a9);--line:light-dark(#e4ece8,#1e3a2f);
+--pine:#0e3b2c;--pine2:#134a37;--em:light-dark(#0f7a55,#35d3a4);--fiber:#35d3a4;
+--plum:#2a1e5c;--plum2:#34257a;--mint:#3ddc97;--card:light-dark(#ffffff,#13261f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'IBM Plex Sans Arabic',Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:'Readex Pro','IBM Plex Sans Arabic',sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(32px,4.6vw,52px);font-weight:700}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:700}
+h3{font-size:19px;font-weight:600}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lead{font-size:18px;color:var(--mute);max-width:62ch;margin-top:14px}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:14px;font-weight:600;text-decoration:none;font-size:16px;border:0;cursor:pointer}
+a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(--fiber);outline-offset:3px}
+
+/* شريط التنقل */
+nav{position:sticky;top:0;z-index:5;background:var(--pine);color:#fff;padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:18px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Readex Pro';font-weight:700;font-size:19px;text-decoration:none;flex:none}
+.links{display:flex;gap:6px;overflow-x:auto;flex:1;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;color:#cfe5db;padding:10px 12px;border-radius:10px;font-size:15px}
+.links a:hover{background:var(--pine2);color:#fff}
+nav .btn{background:var(--fiber);color:var(--pine);flex:none}
+@media(max-width:760px){.links{display:none}nav .btn{margin-inline-start:auto;padding:0 16px}}
+
+/* الواجهة */
+.hero{background:var(--pine);color:#fff;padding-top:clamp(28px,4vw,56px);padding-bottom:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .lead{color:#c3dcd1}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.b-net{background:#fff;color:var(--pine)}
+.b-sub{background:var(--plum2);color:#fff;box-shadow:inset 0 0 0 1px #5b4bb0}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;color:#c3dcd1;font-size:15px}
+.facts span{display:flex;align-items:center;gap:8px}
+.facts svg{color:var(--fiber);width:20px;height:20px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* الهاتفان والخيط */
+.stage{position:relative;height:clamp(420px,46vw,560px);align-self:end}
+.phone{position:absolute;bottom:-40px;width:clamp(200px,20vw,250px);aspect-ratio:9/18.5;border-radius:36px;padding:10px;background:linear-gradient(160deg,#2b3a35,#0a120f);box-shadow:0 30px 60px -20px #000a,inset 0 0 0 1.5px #ffffff22}
+.scr{height:100%;border-radius:28px;overflow:hidden;background:#eef3f0;color:#142520;font-size:11px;display:flex;flex-direction:column}
+.p1{inset-inline-start:2%;transform:rotate(-4deg)}
+.p2{inset-inline-end:4%;bottom:-70px;transform:rotate(5deg)}
+.p2 .scr{background:#f3f2f7;color:#1b1838}
+.top{padding:16px 12px 34px;color:#fff}
+.p1 .top{background:#0e3b2c}.p2 .top{background:#2a1e5c}
+.top b{font-family:'Readex Pro';font-size:14px;display:block}
+.top small{opacity:.75}
+.tile{background:#fff;border-radius:14px;margin:0 10px 8px;padding:10px;box-shadow:0 2px 8px -4px #0003}
+.tile:first-of-type{margin-top:-24px}
+.tile .num{font-size:20px;font-weight:700}
+.row{display:flex;align-items:center;gap:8px;padding:5px 0}
+.ring{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:700;font-size:10px}
+.ring i{width:20px;height:20px;border-radius:50%;background:#fff;display:grid;place-items:center;font-style:normal}
+.pill{margin-inline-start:auto;padding:1px 7px;border-radius:8px;font-size:9.5px;font-weight:600}
+.bigring{width:96px;height:96px;margin:4px auto 6px;border-radius:50%;background:conic-gradient(#3ddc97 0 60%,#e4e2ec 0);display:grid;place-items:center}
+.bigring div{width:78px;height:78px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center;line-height:1.1}
+.bigring .num{font-size:24px}
+.mbtn{display:block;text-align:center;background:#34257a;color:#fff;border-radius:10px;padding:7px;font-weight:600;margin-top:6px}
+.fiber{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.fiber path{fill:none;stroke-width:3;stroke-linecap:round}
+.pulse{stroke-dasharray:14 400;animation:run 3.2s linear infinite}
+@keyframes run{from{stroke-dashoffset:414}to{stroke-dashoffset:0}}
+.tag{position:absolute;background:#fff;color:#142520;border-radius:12px;padding:8px 12px;font-size:13px;font-weight:600;box-shadow:0 10px 24px -10px #0008;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.tag svg{width:18px;height:18px;color:#0f7a55}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none}html{scroll-behavior:auto}}
+@media(max-width:520px){.phone{width:170px}.p1{inset-inline-start:0}.p2{inset-inline-end:0}.tag{font-size:12px}}
+
+/* كيف يعمل */
+.how{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px;position:relative}
+.steps::before{content:"";position:absolute;top:27px;inset-inline:12%;height:3px;background:linear-gradient(90deg,var(--plum2),var(--fiber));border-radius:2px}
+.step{position:relative;text-align:center}
+.dot{width:56px;height:56px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:var(--card);box-shadow:0 0 0 3px var(--soft),0 0 0 5px var(--line);color:var(--em)}
+.step.s .dot{color:#7a68d6}
+.who{display:inline-block;font-size:13px;font-weight:600;border-radius:8px;padding:2px 10px;margin-bottom:8px;background:light-dark(#e7f4ee,#173a2d);color:var(--em)}
+.step.s .who{background:light-dark(#ece9f7,#2a2350);color:light-dark(#34257a,#b9aef0)}
+.step p{color:var(--mute);font-size:15px;margin-top:6px;max-width:30ch;margin-inline:auto}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}.steps::before{inset-inline:auto;inset-inline-start:27px;top:20px;bottom:20px;width:3px;height:auto}.step{text-align:start;display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px}.dot{margin:0}.step p{margin-inline:0}}
+
+/* مزايا التطبيقين */
+.app{color:#fff}
+.app.net{background:var(--pine)}
+.app.sub{background:var(--plum)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px}
+.app .lead{color:light-dark(#c3dcd1,#c3dcd1)}
+.app.sub .lead{color:#cdc6ec}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:2px;margin-top:40px;border-radius:20px;overflow:hidden}
+.f{padding:26px;background:#ffffff0d}
+.app.net .f{background:var(--pine2)}
+.app.sub .f{background:#33276b}
+.f svg{width:30px;height:30px;color:var(--fiber);margin-bottom:14px}
+.app.sub .f svg{color:var(--mint)}
+.f p{color:#c3dcd1;font-size:15px;margin-top:8px}
+.app.sub .f p{color:#cdc6ec}
+.plat{display:flex;flex-wrap:wrap;gap:10px}
+.plat span{display:flex;align-items:center;gap:8px;border:1px solid #ffffff33;border-radius:12px;padding:8px 14px;font-size:15px}
+.plat svg{width:20px;height:20px}
+
+/* الباقات */
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px;align-items:stretch}
+.plan{border:1px solid var(--line);border-radius:20px;padding:26px 22px;display:flex;flex-direction:column;gap:6px;background:var(--card)}
+.plan.best{background:var(--pine);color:#fff;border-color:var(--pine);position:relative}
+.plan .badge{position:absolute;top:-13px;inset-inline-start:20px;background:var(--fiber);color:var(--pine);font-size:13px;font-weight:700;border-radius:8px;padding:3px 10px}
+.plan .dur{font-size:15px;color:var(--mute)}
+.plan.best .dur,.plan.best .per{color:#c3dcd1}
+.plan .price{font-size:clamp(30px,3vw,38px);font-weight:700;margin-top:6px}
+.plan .price small{font-size:16px;font-weight:500;margin-inline-start:4px}
+.per{font-size:14px;color:var(--mute);min-height:22px}
+.plan ul{list-style:none;padding:0;margin:14px 0 20px;display:grid;gap:8px;font-size:15px}
+.plan li{display:flex;gap:8px;align-items:start}
+.plan li svg{width:20px;height:20px;color:var(--em);margin-top:3px}
+.plan.best li svg{color:var(--fiber)}
+.plan .btn{margin-top:auto;justify-content:center;background:var(--soft);color:var(--ink)}
+.plan.best .btn{background:var(--fiber);color:var(--pine)}
+.note{margin-top:18px;font-size:14px;color:var(--mute);display:flex;gap:8px;align-items:start}
+.note svg{width:20px;height:20px;margin-top:2px}
+@media(max-width:980px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.plans{grid-template-columns:minmax(0,1fr)}}
+.subfree{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:14px;border-radius:18px;padding:18px 22px;background:light-dark(#ece9f7,#221c45);color:light-dark(#2a1e5c,#ddd6fb)}
+.subfree b{font-family:'Readex Pro'}
+
+/* الاشتراك */
+.join{background:var(--soft)}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+.fl{background:var(--card);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.fl svg{width:28px;height:28px;color:var(--em)}
+.fl p{color:var(--mute);font-size:15px}
+@media(max-width:900px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.flow{grid-template-columns:minmax(0,1fr)}}
+
+/* الأسئلة */
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:40px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:'Readex Pro';font-size:22px;color:var(--em);line-height:1}
+details[open] summary::after{content:"−"}
+details p{padding:0 0 18px;color:var(--mute);max-width:68ch}
+@media(max-width:860px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* التواصل والتذييل */
+.contact{background:var(--pine);color:#fff}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
+.contact .lead{color:#c3dcd1}
+.dl{display:flex;flex-wrap:wrap;gap:12px}
+.wa{background:#25d366;color:#0b2b18}
+.dlb{background:#ffffff14;color:#fff;box-shadow:inset 0 0 0 1px #ffffff33}
+.dlb small{display:block;font-size:12px;font-weight:400;opacity:.75;line-height:1.1}
+.dlb span{line-height:1.2;text-align:start}
+.dlgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}
+.dlc{background:var(--pine2);border-radius:20px;padding:24px;display:grid;gap:16px;align-content:start}
+.dlc.sub{background:var(--plum2)}
+.dlc h3 small{font-family:'IBM Plex Sans Arabic';font-size:14px;font-weight:400;opacity:.75;margin-inline-start:6px}
+@media(max-width:760px){.dlgrid{grid-template-columns:minmax(0,1fr)}}
+footer{background:#0a2a1f;color:#a9c5b9;padding-block:26px;padding-inline:max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+footer nav{all:unset;display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{color:#cfe5db}
+.sample{font-size:13px;color:var(--mute);margin-top:10px}
+</style>
+</head>
+<body>
+
+<nav aria-label="التنقل الرئيسي">
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#134a37"/><path d="M8 14a11 11 0 0 1 16 0" stroke="#35d3a4" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M11.5 18a6 6 0 0 1 9 0" stroke="#3ddc97" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="16" cy="22" r="2.2" fill="#fff"/></svg>
+      وكيل نت ومشترك نت
+    </a>
+    <div class="links">
+      <a href="#how">كيف يعمل</a><a href="#netagent">وكيل نت</a><a href="#mushtarak">مشترك نت</a><a href="#plans">الباقات</a><a href="#join">الاشتراك</a><a href="#faq">الأسئلة</a>
+    </div>
+    <a class="btn" href="#download">حمّل التطبيق</a>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div style="padding-bottom:clamp(28px,5vw,72px)">
+      <h1>تطبيق للوكيل وتطبيق لمشتركيه، يعملان معاً</h1>
+      <p class="lead">وكيل نت يدير مشتركيك وحساباتك ويتزامن مع ساس تلقائياً. ومشترك نت يعطي كل مشترك أيامه المتبقية وطلب التجديد وفحص خدمته والدعم، فتصلك طلباته مباشرة.</p>
+      <div class="cta">
+        <a class="btn b-net" href="#netagent">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>
+          أنا وكيل
+        </a>
+        <a class="btn b-sub" href="#mushtarak">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
+          أنا مشترك
+        </a>
+      </div>
+      <div class="facts">
+        <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>مزامنة ساس تلقائية</span>
+        <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>أندرويد وويندوز والويب</span>
+        <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>تجربة مجانية 15 يوماً</span>
+      </div>
+    </div>
+
+    <div class="stage" aria-label="صورة توضيحية للتطبيقين مرتبطين">
+      <svg class="fiber" viewBox="0 0 600 560" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M150 300 C 260 160, 360 420, 460 250" stroke="#ffffff22"/>
+        <path class="pulse" d="M150 300 C 260 160, 360 420, 460 250" stroke="#35d3a4"/>
+      </svg>
+      <div class="phone p2" aria-hidden="true"><div class="scr">
+        <div class="top"><b>مشترك نت</b><small>أهلاً أحمد</small></div>
+        <div class="tile" style="text-align:center">
+          <div class="bigring"><div><span class="num">18</span><br>يوماً</div></div>
+          <b>اشتراكك فعّال</b><br><small style="color:#5b5873">الباقة 35 ميغا، تنتهي 10 كانون الثاني</small>
+          <span class="mbtn">طلب تجديد</span>
+        </div>
+        <div class="tile"><div class="row"><span style="color:#1f9d61;font-size:16px">●</span><b>فحص خدمتي</b><span class="pill" style="background:#e3f6ec;color:#1f9d61">الخدمة سليمة</span></div></div>
+        <div class="tile"><div class="row"><b>راوتر البيت</b><span class="pill" style="background:#ece9f7;color:#34257a">تغيير كلمة الواي فاي</span></div></div>
+      </div></div>
+      <div class="phone p1" aria-hidden="true"><div class="scr">
+        <div class="top"><b>وكيل نت</b><small>متصل بساس، آخر مزامنة قبل دقيقتين</small></div>
+        <div class="tile"><small style="color:#4e6159">تقرير اليوم</small><div class="num">485,000 <small style="font-size:11px">د.ع</small></div></div>
+        <div class="tile">
+          <b>يحتاج متابعتك اليوم</b>
+          <div class="row"><span class="ring" style="background:conic-gradient(#e39a1c 0 10%,#e4ece8 0)"><i>ع</i></span>علي<span class="pill" style="background:#fff1dc;color:#8a4f00">ينتهي غداً</span></div>
+          <div class="row"><span class="ring" style="background:conic-gradient(#c23b3b 0 0%,#e4ece8 0)"><i>م</i></span>مصطفى<span class="pill" style="background:#fde8e8;color:#9e2a2a">دين 25,000</span></div>
+          <div class="row"><span class="ring" style="background:conic-gradient(#0f7a55 0 60%,#e4ece8 0)"><i>أ</i></span>أحمد<span class="pill" style="background:#e7f4ee;color:#0b5c40">طلب تجديد</span></div>
+        </div>
+        <div class="tile"><b>تذكرة دعم جديدة</b><br><small style="color:#4e6159">من أحمد، مع بطاقة فحص الخدمة</small></div>
+      </div></div>
+      <div class="tag" style="top:14%;inset-inline-start:34%"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>طلب التجديد وصل للوكيل</div>
+    </div>
+  </div>
+</header>
+
+<section class="band how" id="how">
+  <div class="wrap">
+    <h2>كيف يعمل التطبيقان معاً</h2>
+    <p class="lead">يبدأ الوكيل، ثم يرتبط مشتركوه به بمسح باركود واحد. بعدها كل ما يطلبه المشترك يصل إلى وكيله.</p>
+    <div class="steps">
+      <div class="step"><div class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></div><div><span class="who">الوكيل</span><h3>يربط حساب ساس</h3><p>يُدخل بيانات ساس مرة واحدة، فتُجلب قائمة المشتركين وتتحدث تلقائياً.</p></div></div>
+      <div class="step"><div class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg></div><div><span class="who">الوكيل</span><h3>يعرض باركود الماستر</h3><p>باركود خاص بالوكيل يعرضه في محله أو يرسله لمشتركيه.</p></div></div>
+      <div class="step s"><div class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 12h10"/></svg></div><div><span class="who">المشترك</span><h3>يمسحه بمشترك نت</h3><p>فيظهر له اشتراكه وأيامه المتبقية وديونه لدى وكيله.</p></div></div>
+      <div class="step s"><div class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div><span class="who">المشترك</span><h3>يطلب ويتواصل</h3><p>طلب تجديد أو تذكرة دعم مع نتيجة فحص الخدمة، تصل للوكيل فوراً.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band app net" id="netagent">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>وكيل نت</h2><p class="lead">مكتبك كاملاً في هاتفك أو حاسوبك: المشتركون والتفعيل والديون والتقارير، متصلاً بساس.</p></div>
+      <div class="plat">
+        <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/></svg>أندرويد</span>
+        <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>ويندوز</span>
+        <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>الويب</span>
+      </div>
+    </div>
+    <div class="grid" id="netF"></div>
+  </div>
+</section>
+
+<section class="band app sub" id="mushtarak">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>مشترك نت</h2><p class="lead">تطبيق مجاني لمشتركيك: يعرف كل واحد وضع اشتراكه ويتصرف بنفسه، فتقل المكالمات عليك.</p></div>
+      <div class="plat">
+        <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/></svg>أندرويد</span>
+        <span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>الويب</span>
+      </div>
+    </div>
+    <div class="grid" id="subF"></div>
+  </div>
+</section>
+
+<section class="band" id="plans">
+  <div class="wrap">
+    <h2>باقات وكيل نت</h2>
+    <p class="lead">كل الباقات فيها كل المزايا، ويختلف فقط طول المدة. ابدأ بالتجربة المجانية ثم اختر ما يناسبك.</p>
+    <div class="plans" id="planG"></div>
+    <p class="note"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>الأسعار محدّثة دائماً من التطبيق نفسه، وتدفع وترسل الإيصال من داخل التطبيق.</p>
+    <div class="subfree"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="color:#3ddc97"><rect x="6" y="2" width="12" height="20" rx="3"/></svg><span><b>مشترك نت مجاني للمشتركين.</b> لا يدفع المشترك شيئاً، ويرتبط بوكيله بمسح الباركود.</span></div>
+  </div>
+</section>
+
+<section class="band join" id="join">
+  <div class="wrap">
+    <h2>كيف تشترك</h2>
+    <p class="lead">كل الخطوات من داخل التطبيق، ولا تحتاج أن تراسل أحداً لتبدأ.</p>
+    <div class="flow" id="flowG"></div>
+  </div>
+</section>
+
+<section class="band faq" id="faq">
+  <div class="wrap">
+    <div><h2>أسئلة يسألها الوكلاء</h2><p class="lead">لم تجد جوابك؟ راسل الدعم على واتساب.</p></div>
+    <div id="faqL"></div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>حمّل التطبيق وابدأ اليوم</h2>
+      <p class="lead">الدعم الفني على واتساب: <bdi dir="ltr">0773 116 3883</bdi></p>
+    </div>
+    <a class="btn wa" href="https://wa.me/9647731163883"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>راسل الدعم</a>
+  </div>
+  <div class="wrap dlgrid" id="download">
+    <div class="dlc">
+      <h3>وكيل نت <small>للوكيل</small></h3>
+      <div class="dl" id="dlNet"></div>
+    </div>
+    <div class="dlc sub">
+      <h3>مشترك نت <small>للمشترك، مجاني</small></h3>
+      <div class="dl" id="dlSub"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 وكيل نت ومشترك نت</span>
+    <nav aria-label="روابط التذييل"><a href="#faq">الأسئلة الشائعة</a><a href="https://hameedwaheed751-max.github.io/ha/privacy-policy.html">خصوصية وكيل نت</a><a href="https://hameedwaheed751-max.github.io/ha/mushtarak-net-privacy.html">خصوصية مشترك نت</a><a href="https://hameedwaheed751-max.github.io/ha/account-deletion.html">حذف حساب وكيل نت</a><a href="https://hameedwaheed751-max.github.io/ha/mushtarak-net-delete-account.html">حذف حساب مشترك نت</a><a href="https://wa.me/9647731163883">الدعم</a></nav>
+  </div>
+</footer>
+
+<script>
+{
+const ic = {
+  users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/>',
+  sync:'<path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/>',
+  wallet:'<path d="M20 7H5a2 2 0 0 1 0-4h13v4"/><path d="M3 5v14a2 2 0 0 0 2 2h15V7"/><path d="M16 14h.01"/>',
+  chart:'<path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/>',
+  msg:'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
+  qr:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 20h1"/>',
+  bell:'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
+  pulse:'<path d="M3 12h4l3-8 4 16 3-8h4"/>',
+  ring:'<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/><path d="M12 8v4l2 2"/>',
+  check:'<path d="M20 6 9 17l-5-5"/>',
+  router:'<rect x="2" y="13" width="20" height="8" rx="2"/><path d="M6 17h.01M10 17h.01M15 9a4 4 0 0 0-6 0M18 6a8 8 0 0 0-12 0"/>',
+  life:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="m4.9 4.9 4.3 4.3M14.8 14.8l4.3 4.3M14.8 9.2l4.3-4.3M4.9 19.1l4.3-4.3"/>',
+  game:'<rect x="2" y="7" width="20" height="11" rx="4"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M18 13h.01"/>',
+  ball:'<circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 4.5h-5L8 10z"/>',
+  download:'<path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/>',
+  gift:'<rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8S10 3 7.5 4.5 9 8 12 8s4.5-2 4.5-3.5S12 8 12 8"/>',
+  card:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',
+  receipt:'<path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/>',
+};
+const svg = k => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg>`;
+const feat = a => a.map(([k,t,d]) => `<div class="f">${svg(k)}<h3>${t}</h3><p>${d}</p></div>`).join('');
+
+document.getElementById('netF').innerHTML = feat([
+  ['sync','مزامنة ساس تلقائية','قائمة المشتركين وحالة الاتصال تتحدث وحدها، دون إدخال يدوي.'],
+  ['users','المشتركون بنظرة واحدة','حلقة الأيام حول كل مشترك تبين كم بقي له، وفلاتر للفعال والمنتهي والقريب من الانتهاء والمدين.'],
+  ['wallet','التفعيل والديون','تفعيل وتجديد بضغطة، ودفتر ديون لكل مشترك مع التسديد الجزئي.'],
+  ['chart','تقرير اليوم والتقارير','الواصل من التفعيل والتسديد كل يوم، وتقارير حسابية بالفترة التي تختارها.'],
+  ['msg','واتساب والدردشة','مراسلة المشترك على واتساب من بطاقته، ودردشة داخل التطبيق.'],
+  ['bell','يحتاج متابعتك اليوم','من ينتهي اشتراكه ومن عليه دين ومن طلب تجديداً، مع الزر المناسب بجانب كل واحد.'],
+  ['qr','باركود الماستر','يربط مشتركيك بك في مشترك نت بمسح واحد.'],
+  ['pulse','فحص الاتصال والسرعة','فحص الاتصال واختبار السرعة وقائمة الأجهزة، من التطبيق نفسه.'],
+]);
+document.getElementById('subF').innerHTML = feat([
+  ['ring','أيامي المتبقية','حلقة كبيرة تبين الأيام المتبقية وتاريخ الانتهاء والباقة.'],
+  ['sync','طلب تجديد','يرسل المشترك طلب التجديد من التطبيق، فيصل مباشرة إلى وكيله.'],
+  ['wallet','الديون والدفعات','يرى المشترك ما عليه وما دفعه، بنفس أرقام دفتر الوكيل.'],
+  ['check','فحص خدمتي','يفحص الاتصال وسرعة المواقع، ويرفق النتيجة بتذكرة الدعم.'],
+  ['router','راوتر البيت','تغيير اسم وكلمة الواي فاي وإعادة التشغيل لراوترات هواوي وتي بي لينك وتيندا. كلمة الراوتر تبقى على الجهاز.'],
+  ['life','الدعم الفني','تذكرة دعم تصل للوكيل مع بطاقة الفحص، فيعرف المشكلة قبل أن يتصل.'],
+  ['ball','مباريات اليوم','نتائج ومواعيد المباريات في شاشة الرياضة.'],
+  ['game','ركن الترفيه','دومينو وطاولة ضد الهاتف أو ضد صديق، وألعاب كلمات وأسئلة.'],
+]);
+
+// الأسعار يكتبها المدير في «الأسعار وبيانات الدفع» داخل وكيل نت، والموقع يقرؤها من هنا.
+const PRICES_URL = 'https://wakeiq-4b97b-default-rtdb.europe-west1.firebasedatabase.app/publicConfig/planPrices.json';
+const plans = [
+  {k:'free_15_days', n:'تجربة مجانية', days:15, free:true},
+  {k:'three_months', n:'3 أشهر', days:90},
+  {k:'six_months', n:'6 أشهر', days:183},
+  {k:'one_year', n:'سنة', days:365, best:true},
+];
+const fmt = n => n.toLocaleString('en-US');
+const inc = ['كل المزايا','مزامنة ساس تلقائية','ربط مشترك نت لمشتركيك'];
+// مثل normalizePrice في التطبيق: أرقام فقط، دون فواصل، وتقبل الأرقام العربية.
+const toPrice = raw => {
+  const d = String(raw ?? '').replace(/[\s,٬]/g,'').replace(/[٠-٩]/g, c => '٠١٢٣٤٥٦٧٨٩'.indexOf(c));
+  return /^[1-9][0-9]*$/.test(d) ? Number(d) : null;
+};
+const drawPlans = (prices, state) => {
+  document.getElementById('planG').innerHTML = plans.map(x => {
+    const p = x.free ? null : toPrice(prices[x.k]);
+    const price = x.free ? 'مجاناً'
+      : p ? `${fmt(p)}<small>د.ع</small>`
+      : `<span style="font-size:18px">${state === 'loading' ? 'جارٍ جلب السعر' : 'السعر داخل التطبيق'}</span>`;
+    const per = x.free ? 'مرة واحدة لكل حساب'
+      : p ? `نحو ${fmt(Math.round(p / (x.days / 30) / 250) * 250)} د.ع بالشهر` : '';
+    return `<div class="plan${x.best?' best':''}">
+      ${x.best?'<span class="badge">الأوفر</span>':''}
+      <h3>${x.n}</h3><span class="dur">${x.days} يوماً</span>
+      <div class="price num">${price}</div>
+      <span class="per">${per}</span>
+      <ul>${inc.map(t=>`<li>${svg('check')}${t}</li>`).join('')}</ul>
+      <a class="btn" href="#download">${x.free?'ابدأ التجربة':'اختر الباقة من التطبيق'}</a>
+    </div>`;
+  }).join('');
+};
+drawPlans({}, 'loading');
+fetch(PRICES_URL, {cache:'no-store'})
+  .then(r => r.ok ? r.json() : Promise.reject(r.status))
+  .then(v => drawPlans(v && typeof v === 'object' ? v : {}, 'ready'))
+  .catch(() => drawPlans({}, 'failed'));
+
+// روابط التحميل في مكان واحد: غيّر الرابط هنا فقط.
+const DL = {
+  net: [
+    ['download','Google Play','أندرويد','https://play.google.com/store/apps/details?id=com.netagent.app'],
+    ['pc','ويندوز','تحميل مباشر','https://github.com/hameedwaheed751-max/apps-site/releases/latest/download/NetAgent-Setup.exe'],
+    ['web','الويب','افتح في المتصفح','https://hameedwaheed751-max.github.io/ha/'],
+  ],
+  sub: [
+    ['download','Google Play','أندرويد','https://play.google.com/store/apps/details?id=com.mushtaraknet.app'],
+    ['web','الويب','افتح في المتصفح','https://mushtarak-net.onrender.com/'],
+  ],
+};
+ic.pc = '<rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>';
+ic.web = '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>';
+const dl = a => a.map(([k,t,s,u]) => `<a class="btn dlb" href="${u}" rel="noopener">${svg(k)}<span><small>${s}</small>${t}</span></a>`).join('');
+document.getElementById('dlNet').innerHTML = dl(DL.net);
+document.getElementById('dlSub').innerHTML = dl(DL.sub);
+
+document.getElementById('flowG').innerHTML = [
+  ['download','حمّل وكيل نت','من Google Play أو نسخة ويندوز أو الويب.'],
+  ['gift','أنشئ حسابك','تبدأ التجربة المجانية 15 يوماً فور التسجيل.'],
+  ['card','اختر باقتك وحوّل المبلغ','بيانات الدفع تظهر لك داخل التطبيق عند اختيار الباقة.'],
+  ['receipt','أرسل صورة الإيصال','تراجعها الإدارة وتُضاف أيام الباقة بعد المدة المتبقية لك.'],
+].map(([k,t,d]) => `<div class="fl">${svg(k)}<h3>${t}</h3><p>${d}</p></div>`).join('');
+
+document.getElementById('faqL').innerHTML = [
+  ['هل أحتاج إدخال مشتركيّ يدوياً؟','لا. تربط حساب ساس مرة واحدة، فيجلب التطبيق المشتركين ويحدّثهم تلقائياً.'],
+  ['هل يدفع مشتركيّ شيئاً لمشترك نت؟','لا، مشترك نت مجاني للمشترك. يحمّله ويمسح باركود الماستر الخاص بك فيرتبط بك.'],
+  ['إذا جدّدت قبل انتهاء باقتي، هل أخسر الأيام الباقية؟','لا. تُضاف أيام الباقة الجديدة بعد المدة المتبقية، أو من يوم التجديد إذا كانت الباقة منتهية.'],
+  ['هل أستطيع العمل من الحاسوب؟','نعم. وكيل نت يعمل على أندرويد وويندوز والويب بنفس الحساب.'],
+  ['كيف أدفع؟','تختار الباقة من داخل التطبيق فتظهر لك بيانات الدفع، ثم ترسل صورة الإيصال وتراجعها الإدارة.'],
+  ['هل يرى أحد كلمة راوتر المشترك؟','لا. كلمة الراوتر تُحفظ على جهاز المشترك فقط ولا تُرسل لأي خادم.'],
+  ['هل أستطيع حذف حسابي؟','نعم، من داخل التطبيق، وتُحذف بياناتك.'],
+].map(([q,a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
