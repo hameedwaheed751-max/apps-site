@@ -423,6 +423,27 @@ fetch(PRICES_URL, {cache:'no-store'})
   .catch(() => drawPlans({}, 'failed'));
 
 // عدّاد الزيارات: كل متصفح يُحسب مرة في اليوم، والعدد يراه المدير في وكيل نت فقط.
+// من أين جاء الزائر: ?from=whatsapp في الرابط أولاً، ثم الموقع الذي فتح الرابط.
+// المصادر نفسها المسموحة في القاعدة، وغيرها «other».
+function visitSource(search, referrer, ownHost) {
+  try {
+    const q = new URLSearchParams(search);
+    const p = (q.get('from') || q.get('utm_source') || '').toLowerCase();
+    const alias = {wa: 'whatsapp', fb: 'facebook', ig: 'instagram', tg: 'telegram'};
+    const known = ['whatsapp', 'facebook', 'instagram', 'tiktok', 'telegram', 'google'];
+    if (p) return known.includes(alias[p] || p) ? (alias[p] || p) : 'other';
+    if (!referrer) return 'direct';
+    const h = new URL(referrer).hostname.replace(/^www\./, '');
+    if (h === ownHost) return 'direct';
+    if (/(^|\.)(whatsapp\.com|whatsapp\.net|wa\.me)$/.test(h)) return 'whatsapp';
+    if (/(^|\.)(facebook\.com|fb\.com|fb\.me|messenger\.com)$/.test(h)) return 'facebook';
+    if (/(^|\.)instagram\.com$/.test(h)) return 'instagram';
+    if (/(^|\.)tiktok\.com$/.test(h)) return 'tiktok';
+    if (/(^|\.)(t\.me|telegram\.org|telegram\.me)$/.test(h)) return 'telegram';
+    if (/(^|\.)google\.[a-z.]+$/.test(h)) return 'google';
+    return 'other';
+  } catch (_) { return 'direct'; }
+}
 // القاعدة في Firebase لا تسمح إلا بزيادة العدد بواحد، ولا تسمح لأحد بقراءته غير المدير.
 (() => {
   const VISITS_URL = 'https://wakeiq-4b97b-default-rtdb.europe-west1.firebasedatabase.app/siteVisits.json';
@@ -432,7 +453,8 @@ fetch(PRICES_URL, {cache:'no-store'})
   const one = {'.sv': {increment: 1}};
   fetch(VISITS_URL, {
     method: 'PATCH',
-    body: JSON.stringify({total: one, ['days/' + day]: one, ['months/' + month]: one}),
+    body: JSON.stringify({total: one, ['days/' + day]: one, ['months/' + month]: one,
+      ['sources/' + visitSource(location.search, document.referrer, location.hostname)]: one}),
   }).then(r => {
     if (r.ok) try { localStorage.setItem('wn-visit', day); } catch (_) {}
   }).catch(() => {});
