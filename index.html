@@ -422,6 +422,22 @@ fetch(PRICES_URL, {cache:'no-store'})
   .then(v => drawPlans(v && typeof v === 'object' ? v : {}, 'ready'))
   .catch(() => drawPlans({}, 'failed'));
 
+// عدّاد الزيارات: كل متصفح يُحسب مرة في اليوم، والعدد يراه المدير في وكيل نت فقط.
+// القاعدة في Firebase لا تسمح إلا بزيادة العدد بواحد، ولا تسمح لأحد بقراءته غير المدير.
+(() => {
+  const VISITS_URL = 'https://wakeiq-4b97b-default-rtdb.europe-west1.firebasedatabase.app/siteVisits.json';
+  const day = new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10); // بتوقيت بغداد
+  const month = day.slice(0, 7);
+  try { if (localStorage.getItem('wn-visit') === day) return; } catch (_) {}
+  const one = {'.sv': {increment: 1}};
+  fetch(VISITS_URL, {
+    method: 'PATCH',
+    body: JSON.stringify({total: one, ['days/' + day]: one, ['months/' + month]: one}),
+  }).then(r => {
+    if (r.ok) try { localStorage.setItem('wn-visit', day); } catch (_) {}
+  }).catch(() => {});
+})();
+
 // روابط التحميل في مكان واحد: غيّر الرابط هنا فقط.
 const DL = {
   net: [
